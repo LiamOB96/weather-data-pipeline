@@ -1,0 +1,15 @@
+# Virtual environment
+.venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Credentials and environment variables
+.env
+
+# Temporary development files
+test.py
+
+# Editor settings
+.vscode/
